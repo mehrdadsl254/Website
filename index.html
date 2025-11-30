@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Mehrdad Salehi · Applied AI researcher and Computer Engineering student focused on reliable multimodal intelligence."
+    />
+    <title>Mehrdad Salehi · Personal Site</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <header class="hero" id="home">
+      <div class="hero__nav container">
+        <div class="logo">
+          <span class="logo__mark">MS</span>
+          <span class="logo__text">Mehrdad Salehi</span>
+        </div>
+        <nav class="nav" aria-label="Primary">
+          <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">
+            <span class="sr-only">Toggle navigation</span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+          <ul class="nav__links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#research">Research</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle color mode">
+          <span aria-hidden="true">☀️</span>
+        </button>
+      </div>
+      <div class="hero__content container">
+        <div class="hero__text">
+          <p class="eyebrow">Applied AI · Multimodal Reasoning · Teaching</p>
+          <h1>Building dependable multimodal intelligence for the real world.</h1>
+          <p class="hero__lead">
+            I'm Mehrdad Salehi, a final-semester Computer Engineering student at Amirkabir University of Technology and a research
+            assistant in Dr. Mahdieh Soleymani Baghshah's lab at Sharif University. I focus on interpretability, reward design, and
+            reinforcement learning systems that keep large language and vision-language models grounded.
+          </p>
+          <div class="hero__cta">
+            <a class="button button--primary" href="mailto:mehrdadsalehi254@gmail.com">Email me</a>
+            <a class="button button--ghost" href="assets/Mehrdad-Salehi-CV.pdf" target="_blank" rel="noopener">Download CV</a>
+            <a class="button button--ghost" href="https://github.com/mehrdadsl254" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+        <div class="hero__card" aria-label="Quick facts">
+          <ul>
+            <li>
+              <span class="label">CGPA</span>
+              <span class="value">19.46 / 20</span>
+              <p>Ranked 2nd overall in Computer Science cohort.</p>
+            </li>
+            <li>
+              <span class="label">National Exam</span>
+              <span class="value">Top 0.3%</span>
+              <p>205th out of 142,000 candidates in Iran's entrance exam.</p>
+            </li>
+            <li>
+              <span class="label">Teaching</span>
+              <span class="value">12+ courses</span>
+              <p>Graduate + undergraduate TA across AI, ML, and theory.</p>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="about">
+        <div class="container grid two">
+          <div>
+            <p class="eyebrow">Statement highlights</p>
+            <h2>Curiosity-fueled engineering with a research compass.</h2>
+            <p>
+              The same obsession with discrete math puzzles that carried me through Iran's competitive entrance exam now fuels my drive to
+              combine rigorous theory with polished engineering outcomes. I've built SMT solvers, RL-driven chess engines, and natural
+              language interfaces that convert everyday voice notes into structured expense logs—all to make abstract concepts tangible.
+            </p>
+            <p>
+              I'm currently preparing applications for MSc programs starting Fall 2026, with Politecnico di Milano at the top of my list
+              for its systems-level excellence. I plan to contribute to research that reduces hallucination, elevates counting and binding
+              reliability, and scales trustworthy reasoning.
+            </p>
+          </div>
+          <div class="pillars">
+            <article>
+              <h3>Community builder</h3>
+              <p>Co-founded the Gereh learning circle to remix international coursework into peer-led seminars.</p>
+            </article>
+            <article>
+              <h3>Student advocate</h3>
+              <p>Served on the Student Union Council, launching technical events and mentorship programs.</p>
+            </article>
+            <article>
+              <h3>Systems thinker</h3>
+              <p>Blend formal methods—like a custom SMT solver—with product-ready UX to keep tools approachable.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--accent" id="research">
+        <div class="container">
+          <p class="eyebrow">Research focus</p>
+          <h2>Making large models measurable, grounded, and teachable.</h2>
+          <div class="cards triples">
+            <article>
+              <header>
+                <p class="tag">Hallucination safety</p>
+                <h3>Symbolic signals for LVLM reliability</h3>
+              </header>
+              <p>
+                Led mitigation research in Dr. Soleymani Baghshah's lab, pairing supervised fine-tuning with RL post-training. Our signal-based
+                interventions outperformed OPERA and SPARSE on hallucination benchmarks and are headed for publication.
+              </p>
+              <ul>
+                <li>Modular training pipeline + rapid experimentation</li>
+                <li>Evaluation harness for grounding-sensitive tasks</li>
+              </ul>
+            </article>
+            <article>
+              <header>
+                <p class="tag">Counting & binding</p>
+                <h3>Interpretability for spatial reasoning</h3>
+              </header>
+              <p>
+                Probing attention heads in vision-language models to reduce counting bias, repair binding failures, and expose which features
+                drive object correspondence.
+              </p>
+              <ul>
+                <li>Developed attention attribution tooling</li>
+                <li>Fine-grained datasets for compositional queries</li>
+              </ul>
+            </article>
+            <article>
+              <header>
+                <p class="tag">Long-context RL</p>
+                <h3>Rewarding structured reasoning</h3>
+              </header>
+              <p>
+                Built RL frameworks where LLMs provide curriculum-aware rewards for agents navigating unseen environments—pushing compositional
+                generalization beyond static benchmarks.
+              </p>
+              <ul>
+                <li>Hybrid supervise + RL workflow</li>
+                <li>Hierarchical planning for adaptable agents</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="container">
+          <p class="eyebrow">Selected projects</p>
+          <h2>Where research ideas turn into shipped systems.</h2>
+          <div class="cards">
+            <article>
+              <header>
+                <h3>VLM Interpretability Toolkit</h3>
+                <p class="tag">PyTorch · Attention probing</p>
+              </header>
+              <p>Analyzed attention rollout for spatial reasoning and auditing counting steps in multimodal prompts.</p>
+            </article>
+            <article>
+              <header>
+                <h3>LLM-RL Integration Playground</h3>
+                <p class="tag">RLHF · Curriculum design</p>
+              </header>
+              <p>Built an experimentation harness that lets LLM feedback guide multi-stage RL agents.</p>
+            </article>
+            <article>
+              <header>
+                <h3>Kolmogorov-Arnold Networks (KANs)</h3>
+                <p class="tag">Mathematical modeling</p>
+              </header>
+              <p>Reproduced KANs in PyTorch, benchmarking them against classical MLP baselines on scientific datasets.</p>
+            </article>
+            <article>
+              <header>
+                <h3>SMT Solver & Formal Playground</h3>
+                <p class="tag">Theory of Computation</p>
+              </header>
+              <p>Implemented a custom solver to teach undergrads how logical constraints map to executable checkers.</p>
+            </article>
+            <article>
+              <header>
+                <h3>RL Chess Agent + UI</h3>
+                <p class="tag">Reinforcement learning</p>
+              </header>
+              <p>Paired a self-play agent with a friendly interface to explain search depth and move rationale.</p>
+            </article>
+            <article>
+              <header>
+                <h3>Voice-first Expense Assistant</h3>
+                <p class="tag">NLP · Telegram</p>
+              </header>
+              <p>Deployed a bot that parses voice notes and free-form text into structured expense splits.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="experience">
+        <div class="container">
+          <p class="eyebrow">Experience & leadership</p>
+          <h2>A blend of lab research, national programs, and student-led initiatives.</h2>
+          <div class="timeline">
+            <article>
+              <header>
+                <h3>Research Assistant · Sharif University AI Lab</h3>
+                <p class="meta">2023 — Present · Tehran, Iran</p>
+              </header>
+              <p>Leading LVLM hallucination mitigation, interpretability tooling, and long-context reasoning experiments.</p>
+            </article>
+            <article>
+              <header>
+                <h3>Student Union Council · Amirkabir University</h3>
+                <p class="meta">2022 — 2023</p>
+              </header>
+              <p>Organized faculty-wide scientific events and built bridges between instructors and student teams.</p>
+            </article>
+            <article>
+              <header>
+                <h3>Gereh Learning Circle · Co-founder</h3>
+                <p class="meta">2022 — Present</p>
+              </header>
+              <p>Curated global AI courses, mentored peers, and kept the cohort accountable through weekly seminars.</p>
+            </article>
+            <article>
+              <header>
+                <h3>Quera Data Science Bootcamp · Scholar</h3>
+                <p class="meta">Summer 2023</p>
+              </header>
+              <p>Top-ranked for BTC price prediction, combining SQL modeling, Power BI dashboards, CNNs, and NLP stacks.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="teaching">
+        <div class="container grid two">
+          <div>
+            <p class="eyebrow">Teaching & mentorship</p>
+            <h2>Designing hands-on projects that demystify modern AI.</h2>
+            <p>
+              I have supported more than a dozen graduate and undergraduate courses across Sharif University and Amirkabir University,
+              writing project specs on test-time scaling, RL-based post-training, and structured reasoning beyond deep networks.
+            </p>
+          </div>
+          <div class="teaching__list">
+            <article>
+              <h3>Graduate Courses</h3>
+              <ul>
+                <li>Deep Neural Networks (Sharif University, 2024)</li>
+                <li>System 2 (Sharif University, 2024)</li>
+                <li>Reinforcement Learning (Sharif University)</li>
+              </ul>
+            </article>
+            <article>
+              <h3>Undergraduate Courses</h3>
+              <ul>
+                <li>Data Mining · Image Processing · Advanced Programming</li>
+                <li>Theory of Computation · Data Structures & Algorithms · Compiler</li>
+                <li>Foundations of Mathematics · Numerical Computations</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--accent" id="achievements">
+        <div class="container grid two">
+          <div>
+            <p class="eyebrow">Honors</p>
+            <h2>Recognition grounded in persistence.</h2>
+            <ul class="honors">
+              <li>Ranked 2nd among Computer Science students at Amirkabir University (2022).</li>
+              <li>National entrance exam rank 205 / 142,000 (top 0.3%).</li>
+              <li>Silver medalist, Paya League of Basic Sciences.</li>
+            </ul>
+          </div>
+          <div>
+            <p class="eyebrow">Coursework</p>
+            <h2>Favorite classrooms.</h2>
+            <ul class="courses">
+              <li>Large Language Models · Special Topics in AI</li>
+              <li>Deep Neural Networks · Machine Learning · Data Mining</li>
+              <li>Reinforcement Learning · Game Theory · Design & Analysis of Algorithms</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="container">
+          <p class="eyebrow">Toolbox</p>
+          <h2>Skills spanning research notebooks to production systems.</h2>
+          <div class="skills">
+            <article>
+              <h3>Machine Learning</h3>
+              <p>PyTorch, TensorFlow, OpenCV</p>
+            </article>
+            <article>
+              <h3>Data & Analysis</h3>
+              <p>NumPy, pandas, SQL, Power BI</p>
+            </article>
+            <article>
+              <h3>Programming Languages</h3>
+              <p>Python, C++, Java</p>
+            </article>
+            <article>
+              <h3>Languages</h3>
+              <p>English (C1), Persian (native)</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt" id="contact">
+        <div class="container grid two">
+          <div>
+            <p class="eyebrow">Connect</p>
+            <h2>Let's collaborate on grounded AI research.</h2>
+            <p>
+              I'm open to research internships, collaborative papers, and teaching opportunities that explore trustworthy multimodal systems.
+            </p>
+            <div class="contact">
+              <a href="mailto:mehrdadsalehi254@gmail.com">mehrdadsalehi254@gmail.com</a>
+              <a href="tel:+989306711371">+98 930 671 1371</a>
+              <a href="https://github.com/mehrdadsl254" target="_blank" rel="noopener">github.com/mehrdadsl254</a>
+            </div>
+          </div>
+          <form class="contact-form" aria-label="Quick message" action="https://formspree.io/f/mleqzgry" method="POST">
+            <label>
+              <span>Name</span>
+              <input type="text" name="name" required />
+            </label>
+            <label>
+              <span>Email</span>
+              <input type="email" name="email" required />
+            </label>
+            <label>
+              <span>Message</span>
+              <textarea name="message" rows="4" required></textarea>
+            </label>
+            <button class="button button--primary" type="submit">Send</button>
+            <p class="form-hint">No spam—messages route to my inbox via Formspree. Update the action URL if you prefer another provider.</p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <p>© <span id="year"></span> Mehrdad Salehi. Built with accessibility-first HTML, CSS, and vanilla JS.</p>
+        <p class="small">Deploy on GitHub Pages by serving this folder from the <code>docs</code> directory or the main branch root.</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
